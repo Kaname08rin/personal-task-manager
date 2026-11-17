@@ -241,3 +241,41 @@ console.log(
   "Are all tasks priority already set to High, Medium or Low? " +
     allPrioritySet,
 );
+
+//sort tasks by ID (ascending)
+
+tasks.sort(function (a, b) {
+  return a.id - b.id;
+});
+
+tasks.forEach(function (task) {
+  console.log(task.id + " - " + task.title);
+});
+
+// sort tasks by ID (descending)
+
+tasks.sort(function (a, b) {
+  return b.id - a.id;
+});
+
+tasks.forEach(function (task) {
+  console.log(task.id + " - " + task.title);
+});
+
+// sort tasks alphabetically by title
+
+tasks.sort(function (a, b) {
+  return a.title.localeCompare(b.title);
+});
+
+tasks.forEach(function (task) {
+  console.log(task.title);
+});
+
+//reverse the task order
+
+tasks.reverse();
+
+tasks.forEach(function (task) {
+  console.log(task.id + " - " + task.title);
+});
