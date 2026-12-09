@@ -279,3 +279,26 @@ tasks.reverse();
 tasks.forEach(function (task) {
   console.log(task.id + " - " + task.title);
 });
+
+const priorities = ["High", "Medium", "Low"];
+
+console.log(priorities.includes("High"));
+console.log(priorities.includes("Urgent"));
+
+console.log(priorities.indexOf("Medium"));
+console.log(priorities.indexOf("Low"));
+console.log(priorities.indexOf("Urgent"));
+
+// connected to task.map()
+console.log(taskTitles.includes("N1 lesson 3"));
+console.log(taskTitles.includes("N1 lesson 10"));
+
+console.log(taskTitles.indexOf("N1 lesson 5"));
+console.log(taskTitles.indexOf("N1 lesson 10"));
+
+const validCategories = ["Programming", "Japanese Language", "Personal"];
+
+console.log(validCategories.includes("Japanese Language")); //case sensitive
+console.log(validCategories.includes("Work"));
+console.log(validCategories.indexOf("Personal"));
+console.log(validCategories.indexOf("Work"));
