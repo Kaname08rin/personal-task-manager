@@ -302,3 +302,58 @@ console.log(validCategories.includes("Japanese Language")); //case sensitive
 console.log(validCategories.includes("Work"));
 console.log(validCategories.indexOf("Personal"));
 console.log(validCategories.indexOf("Work"));
+
+const tasksNew = tasks.slice(1, 3);
+console.log(tasksNew);
+console.log(tasks);
+
+const tasks1 = tasks.slice();
+
+const tasks1Remove = tasks1.splice(1, 1);
+console.log("--------------------------------\n");
+console.log(tasks1Remove);
+console.log("--------------------------------\n");
+console.log(tasks1);
+
+const tasks2 = tasks.slice();
+
+const newTasks2Item = {
+  id: 6,
+  title: "N1 lesson 6",
+  description: "Japanese class N6",
+  category: "Japanese Language",
+  priority: "Low",
+  completed: false,
+};
+
+tasks2.splice(1, 0, newTasks2Item);
+console.log("--------------------------------\n");
+console.log(newTasks2Item);
+console.log("--------------------------------\n");
+console.log(tasks2);
+
+const tasks3 = tasks.slice();
+
+tasks3.splice(1, 1, newTasks2Item);
+console.log(tasks3);
+
+//more slice and splice
+
+const firstTasks = tasks.slice(0, 2);
+console.log(firstTasks);
+console.log("--------------------------------\n");
+
+const lastTasks = tasks.slice(2, 4);
+console.log(lastTasks);
+console.log("--------------------------------\n");
+
+const tasks4 = tasks.slice();
+
+tasks4.splice(0, 1);
+console.log(tasks4);
+console.log("--------------------------------\n");
+console.log(tasks);
+
+const tasks5 = tasks.slice();
+tasks5.splice(4, 0, newTasks2Item);
+console.log(tasks5);
