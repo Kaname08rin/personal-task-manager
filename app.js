@@ -357,3 +357,32 @@ console.log(tasks);
 const tasks5 = tasks.slice();
 tasks5.splice(4, 0, newTasks2Item);
 console.log(tasks5);
+
+// concat and spread operator
+
+const programmingTasks = ["Learn JavaScript", "Practice Node.js"];
+const personalTasks = ["Cleanroom", "Buy groceries"];
+
+const allTasks = programmingTasks.concat(personalTasks);
+console.log(allTasks);
+console.log(programmingTasks);
+console.log(personalTasks);
+
+const newAllTasks = [...programmingTasks, ...personalTasks];
+console.log(newAllTasks);
+
+const japaneseTasks = ["Review vocabulary", "Practice grammar"];
+const allTasks2 = newAllTasks.concat(japaneseTasks);
+console.log(allTasks2);
+console.log(japaneseTasks);
+
+//
+const workTasks = ["Create Flowchart", "Submit DTR"];
+const studyTasks = ["Complete Lesson 12", "Mimo for Today"];
+const homeTasks = ["Wash Dishes", "Fold clothes"];
+
+const dashboardTasks = [...workTasks, ...studyTasks, ...homeTasks];
+console.log(dashboardTasks);
+console.log(workTasks);
+console.log(studyTasks);
+console.log(homeTasks);
