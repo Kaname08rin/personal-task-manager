@@ -386,3 +386,33 @@ console.log(dashboardTasks);
 console.log(workTasks);
 console.log(studyTasks);
 console.log(homeTasks);
+
+// toLowerCase() and toUpperCase()
+
+const taskTitle = "Complete JavaScript Lesson";
+console.log(taskTitle);
+console.log(taskTitle.toLowerCase());
+console.log(taskTitle.toUpperCase());
+
+const searchInput = " Node.js ";
+console.log(searchInput);
+console.log(searchInput.trim());
+
+const taskTitle1 = "Learn JavaScript and Node.js";
+console.log(taskTitle1.includes("JavaScript"));
+console.log(taskTitle1.includes("Python"));
+console.log(taskTitle1.includes("javascript"));
+
+const taskTitle2 = "LearnJavaScript";
+const searchText = "JAVA";
+console.log(taskTitle2.toLowerCase().includes(searchText.toLowerCase()));
+
+const taskTitle3 = "Practice JavaScript Array Methods";
+const searchInput1 = " javascript ";
+const trimSearchInput = searchInput1.trim();
+const lowerSearchInput = trimSearchInput.toLowerCase();
+const lowerTaskTitle = taskTitle3.toLowerCase();
+console.log(lowerTaskTitle.includes(lowerSearchInput));
+console.log(lowerSearchInput);
+console.log(taskTitle3);
+console.log(searchInput1);
