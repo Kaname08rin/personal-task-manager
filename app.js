@@ -416,3 +416,45 @@ console.log(lowerTaskTitle.includes(lowerSearchInput));
 console.log(lowerSearchInput);
 console.log(taskTitle3);
 console.log(searchInput1);
+
+//replace(), replaceAll(),startWith(),endWith()
+
+const taskTitle4 = "Learn JavaScript";
+const updatedTaskTitle4 = taskTitle4.replace("JavaScript", "Node.js");
+console.log(taskTitle4);
+console.log(updatedTaskTitle4);
+
+const taskDescription =
+  "Study JavaScript, practice JavaScript, and review JavaScript";
+const updatedTaskDescription = taskDescription.replaceAll(
+  "JavaScript",
+  "Node.js",
+);
+console.log(updatedTaskDescription);
+console.log(taskDescription);
+
+const category = "Programming";
+console.log(category.startsWith("Pro"));
+console.log(category.startsWith("pro"));
+
+const fileName = "personal-task-manager.js";
+console.log(fileName.endsWith(".js"));
+console.log(fileName.endsWith(".html"));
+
+const taskDescription2 = "Practice JavaScript every day";
+const updatedTaskDescription2 = taskDescription2.replace(
+  "JavaScript",
+  "Node.js",
+);
+const reminder = "review task, review task, review task";
+const updatedReminder = reminder.replaceAll("review", "complete");
+
+const category2 = "Programming";
+console.log(category2.startsWith("Pro"));
+const fileName2 = "tasks.json";
+console.log(fileName2.endsWith(".json"));
+
+console.log(taskDescription2);
+console.log(updatedTaskDescription2);
+console.log(reminder);
+console.log(updatedReminder);
